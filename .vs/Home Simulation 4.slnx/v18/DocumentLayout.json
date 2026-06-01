@@ -1,0 +1,601 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\areas\\admin\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\areas\\admin\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\areas\\admin\\controllers\\positioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\areas\\admin\\controllers\\positioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\viewmodels\\account\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\viewmodels\\account\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\viewmodels\\account\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\viewmodels\\account\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\areas\\admin\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\areas\\admin\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\areas\\admin\\views\\employee\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\areas\\admin\\views\\employee\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\areas\\admin\\viewmodels\\employee\\createemployeevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\areas\\admin\\viewmodels\\employee\\createemployeevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\areas\\admin\\views\\position\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\areas\\admin\\views\\position\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\areas\\admin\\views\\position\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\areas\\admin\\views\\position\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\areas\\admin\\views\\position\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\areas\\admin\\views\\position\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\areas\\admin\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\areas\\admin\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\areas\\admin\\viewmodels\\position\\updatepositionvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\areas\\admin\\viewmodels\\position\\updatepositionvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\areas\\admin\\viewmodels\\position\\createpositionvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\areas\\admin\\viewmodels\\position\\createpositionvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\areas\\admin\\viewmodels\\employee\\updateemployeevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\areas\\admin\\viewmodels\\employee\\updateemployeevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\utilities\\fileuploadextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\utilities\\fileuploadextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\models\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\models\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|c:\\users\\user\\source\\repos\\home simulation 4\\home simulation 4\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D12654-1557-FD28-7BD9-6D709200302A}|Home Simulation 4\\Home Simulation 4.csproj|solutionrelative:home simulation 4\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Home Simulation 4\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAEwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T04:16:10.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Home Simulation 4\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-01T02:46:49.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Program.cs",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Program.cs",
+              "RelativeToolTip": "Home Simulation 4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T02:28:50.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Home Simulation 4\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T03:26:43.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Areas\\Admin\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Home Simulation 4\\Areas\\Admin\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T03:27:26.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PositionController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Controllers\\PositionController.cs",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Areas\\Admin\\Controllers\\PositionController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Controllers\\PositionController.cs",
+              "RelativeToolTip": "Home Simulation 4\\Areas\\Admin\\Controllers\\PositionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T03:27:44.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginVm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\ViewModels\\Account\\LoginVm.cs",
+              "RelativeDocumentMoniker": "Home Simulation 4\\ViewModels\\Account\\LoginVm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\ViewModels\\Account\\LoginVm.cs",
+              "RelativeToolTip": "Home Simulation 4\\ViewModels\\Account\\LoginVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T04:16:50.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterVm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\ViewModels\\Account\\RegisterVm.cs",
+              "RelativeDocumentMoniker": "Home Simulation 4\\ViewModels\\Account\\RegisterVm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\ViewModels\\Account\\RegisterVm.cs",
+              "RelativeToolTip": "Home Simulation 4\\ViewModels\\Account\\RegisterVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T04:17:19.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Home Simulation 4\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-01T04:19:32.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Home Simulation 4\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-01T04:19:46.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Home Simulation 4\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-01T03:38:34.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Areas\\Admin\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "Home Simulation 4\\Areas\\Admin\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-01T03:32:25.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Views\\Employee\\Update.cshtml",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Areas\\Admin\\Views\\Employee\\Update.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Views\\Employee\\Update.cshtml",
+              "RelativeToolTip": "Home Simulation 4\\Areas\\Admin\\Views\\Employee\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-01T03:32:48.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateEmployeeVm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\ViewModels\\Employee\\CreateEmployeeVm.cs",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Areas\\Admin\\ViewModels\\Employee\\CreateEmployeeVm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\ViewModels\\Employee\\CreateEmployeeVm.cs",
+              "RelativeToolTip": "Home Simulation 4\\Areas\\Admin\\ViewModels\\Employee\\CreateEmployeeVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T03:30:57.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Views\\Position\\Create.cshtml",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Areas\\Admin\\Views\\Position\\Create.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Views\\Position\\Create.cshtml",
+              "RelativeToolTip": "Home Simulation 4\\Areas\\Admin\\Views\\Position\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-01T03:33:15.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Views\\Position\\Update.cshtml",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Areas\\Admin\\Views\\Position\\Update.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Views\\Position\\Update.cshtml",
+              "RelativeToolTip": "Home Simulation 4\\Areas\\Admin\\Views\\Position\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-01T03:33:29.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Views\\Position\\Index.cshtml",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Areas\\Admin\\Views\\Position\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Views\\Position\\Index.cshtml",
+              "RelativeToolTip": "Home Simulation 4\\Areas\\Admin\\Views\\Position\\Index.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwDkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-01T03:32:57.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Views\\Employee\\Create.cshtml",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Areas\\Admin\\Views\\Employee\\Create.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Views\\Employee\\Create.cshtml",
+              "RelativeToolTip": "Home Simulation 4\\Areas\\Admin\\Views\\Employee\\Create.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAA8AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-01T03:32:37.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UpdatePositionVm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\ViewModels\\Position\\UpdatePositionVm.cs",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Areas\\Admin\\ViewModels\\Position\\UpdatePositionVm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\ViewModels\\Position\\UpdatePositionVm.cs",
+              "RelativeToolTip": "Home Simulation 4\\Areas\\Admin\\ViewModels\\Position\\UpdatePositionVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T03:32:05.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CreatePositionVm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\ViewModels\\Position\\CreatePositionVm.cs",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Areas\\Admin\\ViewModels\\Position\\CreatePositionVm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\ViewModels\\Position\\CreatePositionVm.cs",
+              "RelativeToolTip": "Home Simulation 4\\Areas\\Admin\\ViewModels\\Position\\CreatePositionVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T03:31:52.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UpdateEmployeeVm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\ViewModels\\Employee\\UpdateEmployeeVm.cs",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Areas\\Admin\\ViewModels\\Employee\\UpdateEmployeeVm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\ViewModels\\Employee\\UpdateEmployeeVm.cs",
+              "RelativeToolTip": "Home Simulation 4\\Areas\\Admin\\ViewModels\\Employee\\UpdateEmployeeVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T03:31:35.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Home Simulation 4\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-01T03:38:46.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Home Simulation 4\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAADYBAAAAAAAAAAAgwFgBAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-01T03:25:03.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Home Simulation 4\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAIwBAAAAAAAAAAAgwK4BAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-01T03:25:40.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Views\\Home\\Details.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "Home Simulation 4\\Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-01T03:18:22.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FileUploadExtension.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Utilities\\FileUploadExtension.cs",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Utilities\\FileUploadExtension.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Utilities\\FileUploadExtension.cs",
+              "RelativeToolTip": "Home Simulation 4\\Utilities\\FileUploadExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T03:14:06.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\appsettings.json",
+              "RelativeDocumentMoniker": "Home Simulation 4\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\appsettings.json",
+              "RelativeToolTip": "Home Simulation 4\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-01T02:57:49.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Home Simulation 4\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T02:41:46.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Home Simulation 4\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAgwHgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-01T02:46:30.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Home Simulation 4\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-01T02:47:06.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Position.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Models\\Position.cs",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Models\\Position.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Models\\Position.cs",
+              "RelativeToolTip": "Home Simulation 4\\Models\\Position.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T02:49:15.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Home Simulation 4\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAMBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-01T02:46:16.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Models\\Employee.cs",
+              "RelativeToolTip": "Home Simulation 4\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T02:49:04.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Models\\AppUser.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Models\\AppUser.cs",
+              "RelativeToolTip": "Home Simulation 4\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T02:49:26.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Models\\Base\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Home Simulation 4\\Models\\Base\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\Models\\Base\\BaseEntity.cs",
+              "RelativeToolTip": "Home Simulation 4\\Models\\Base\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T02:48:15.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\DAL\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Home Simulation 4\\DAL\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Home Simulation 4\\Home Simulation 4\\DAL\\AppDbContext.cs",
+              "RelativeToolTip": "Home Simulation 4\\DAL\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T02:42:03.472Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
